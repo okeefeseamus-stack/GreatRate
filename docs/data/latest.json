@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-11-27T16:57-05:00",
- "date": "2026-11-27",
- "rate": 6.7,
- "previous": 6.67,
- "change": 0.03,
+ "updated_at": "2026-11-30T22:50-05:00",
+ "date": "2026-11-30",
+ "rate": 6.67,
+ "previous": 6.7,
+ "change": -0.03,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.528,
-   "as_of": "2026-11-24",
+   "value": 6.426,
+   "as_of": "2026-11-25",
    "error": null,
    "excluded": false
   },
@@ -26,8 +26,8 @@
    "note": "Daily lender survey",
    "in_average": true,
    "type": "scrape",
-   "value": 6.93,
-   "as_of": "2026-11-27",
+   "value": 6.95,
+   "as_of": "2026-11-30",
    "error": null,
    "excluded": false
   },
@@ -38,8 +38,8 @@
    "note": "Partner-network quotes",
    "in_average": true,
    "type": "scrape",
-   "value": 6.65,
-   "as_of": "2026-11-27",
+   "value": 6.634,
+   "as_of": "2026-11-30",
    "error": null,
    "excluded": false
   },
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.141,
-   "date": "2026-11-24",
+   "value": 7.121,
+   "date": "2026-11-25",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 4.85,
-   "date": "2026-11-25",
+   "value": 4.94,
+   "date": "2026-11-27",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,7 +96,7 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.44
+   "value": 0.45
   }
  },
  "news": [
@@ -104,28 +104,28 @@
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
-   "published": "2026-11-27",
+   "published": "2026-11-30",
    "preferred": true
   },
   {
-   "title": "Current New York Mortgage And Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XLW83dVNhdGxxUkZhZ25RS3RtN0tFSkw0RWhScmVlLUQxMFdsQnRhMDlkcjRQaXJMa3duS0FhUzZhbFh2cmx1UVFoS1o2MjFQQXRwSThUaEZhZklIQ3I5WmJzXzRmV1FzYXNUdG8tS191Zw?oc=5",
+   "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
    "outlet": "Forbes",
-   "published": "2026-11-27",
+   "published": "2026-11-30",
    "preferred": true
   },
   {
-   "title": "Mortgage and refinance interest rates today, Friday, November 27, 2026: Mortgage rates mixed leading up to the weekend",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQQmtweWI5bEZhOWRCeGc1TWhoTi1wWF9SOUFyb3ZQUzVibWZqRExOb1JENHNHUzRrZGFraEREZmpTTloweXBLWmdMZmd0NmZuWHc5cnZMN3pobVdaOVVUeXB5Y0lPZmttQWNtRXRPR0pxSjVuR2N5aTNkUWhCRlJPRTFfaGh1Zno3bjdvTkZ4NVhOZWhXYnFWTDR3T0dINWNDNmsxWXBiYThYbFZVTHBfc3JHRzBFaXBSdTBuTGJ0NXdySlV6ak1aMHhzd1drNDFUV09YNy1aMUJUUWZDNmdKd1RPMU5MRjdabG1hN2JObXBUN2lielRiY3BVcXlCVTNZWDBRZk10d2EzMnRoN3dNU3RGLUVCWUU3YWRKSzl3Z1ZwNW5Mc3JB?oc=5",
+   "title": "Mortgage and refinance rates today, Monday, November 30, 2026: 30-year purchase mortgage rates higher than 30-year refi rates",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQmtmUHJXeWNqNF9pcWFhaGs0VXZwN095X0pWUGNrMUdBelpZYXRjRHFIRTJCMTRXUEE5bXRTUjJqaUN5NUxFVkI2aldIb2NPWUpIcy1POC1ZZGZxQ2hWU2tET0RxWXoxOXItLVE0bjktUzNBMENUVzA5Ry1ZU0pLR1Zad0ZWRkN0SWl1aHg2UmhqOXdRY0tuWExMRTFDMVlBMGtNaDBNWHlYeUUzRHl2am1WUWZNTmxPajhFTWx4X0NlZmZkWmtpWjNmMThNRFp1dDNpTy1hUEJjOGwxV05Hc0RBczFMWUQ2dGVnN2lZWXFCS1BpWEl5d1MyUUdJeVZ3TGpPMHNrV2N5dGRFMDF6VF9pM0tuQ0FlOURmWWRLdkoweWs?oc=5",
    "outlet": "Yahoo Finance",
-   "published": "2026-11-27",
+   "published": "2026-11-30",
    "preferred": true
   },
   {
-   "title": "Current Minnesota Mortgage And Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5udFc1REphM3p3YnBUYUd2SG55Q1NtbWZkTU8zMWt4a0JiWFJKOXNJcExMdGJTNnRvV3YxSU9HWTJRYU5QZTRjbEVxTDRLNFJqX1Y1MWp3LWlDa01IVS1pQ0xFUzI0eFM3eGM2Ml8ybThFSlU?oc=5",
+   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
    "outlet": "Forbes",
-   "published": "2026-11-27",
+   "published": "2026-11-30",
    "preferred": true
   }
  ]
