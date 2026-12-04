@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-03T10:51-05:00",
- "date": "2026-12-03",
- "rate": 6.76,
- "previous": 6.69,
- "change": 0.07,
+ "updated_at": "2026-12-04T16:28-05:00",
+ "date": "2026-12-04",
+ "rate": 6.71,
+ "previous": 6.76,
+ "change": -0.05,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.571,
-   "as_of": "2026-12-02",
+   "value": 6.545,
+   "as_of": "2026-12-03",
    "error": null,
    "excluded": false
   },
@@ -26,8 +26,8 @@
    "note": "Daily lender survey",
    "in_average": true,
    "type": "scrape",
-   "value": 7.0,
-   "as_of": "2026-12-03",
+   "value": 6.96,
+   "as_of": "2026-12-04",
    "error": null,
    "excluded": false
   },
@@ -38,8 +38,8 @@
    "note": "Partner-network quotes",
    "in_average": true,
    "type": "scrape",
-   "value": 6.697,
-   "as_of": "2026-12-03",
+   "value": 6.615,
+   "as_of": "2026-12-04",
    "error": null,
    "excluded": false
   },
@@ -50,8 +50,8 @@
    "note": "Weekly survey, Thursdays",
    "in_average": false,
    "type": "fred",
-   "value": 6.54,
-   "as_of": "2026-11-25",
+   "value": 6.5,
+   "as_of": "2026-12-03",
    "error": null,
    "excluded": false
   },
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.259,
-   "date": "2026-12-02",
+   "value": 7.265,
+   "date": "2026-12-03",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 5.06,
-   "date": "2026-12-01",
+   "value": 5.08,
+   "date": "2026-12-03",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,36 +96,36 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.5
+   "value": 0.55
   }
  },
  "news": [
   {
-   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-   "outlet": "Forbes",
-   "published": "2026-12-03",
-   "preferred": true
-  },
-  {
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
-   "published": "2026-12-03",
+   "published": "2026-12-04",
    "preferred": true
   },
   {
-   "title": "Mortgage rates today, Dec. 3, 2026: Rates continue heading up",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNGFpc25RU1RROE02a0NWUDJLblVRUG1sVnM0czlULS1lek9oNzRPd0N3RzJEOEdBaVdNUENJN3NMSkZwSzFhUm5qeGRvdlZOUFBFbmpLeE5TQnZPTHViV2sxQkVwVXFFcmRlcDdHZw?oc=5",
+   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "outlet": "Forbes",
+   "published": "2026-12-04",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage rates today, Dec. 4, 2026, rates continue to rise",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qX2dDUDB4OURaVkJfNzRaMTQzcDlfck9raXJJYzUySkxUanVSY3pVeXMzeUxlajU1aWR6N0tLNjNkci11RkdmSklyV3duenVTZnphSkpRMkUxbzQtRWkySVJkWldTLVpFdC1NMjNsTQ?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-03",
+   "published": "2026-12-04",
    "preferred": true
   },
   {
-   "title": "Mortgage and refinance interest rates today, Thursday, December 3, 2026: Purchase rates keep rising",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSGJ0eGdXT3RFZkUxY3gzTXlFQk1FVXFqamoxNkxteDRRVmlBUXpfWW5QRE5hREVqdVcxUmttMDkyenlvUG1kN09LQ2FYbDdRWFREcTlFbVYzTWlqakszRWR3ZFZETjB4cjZtX0VBSldpWlBTeHhqRVBOSFZIMF9xNUNKSDNHcHBNdEdvNGNtLXdaRUIzbkE0bnlXWXp6QVRoZWRkeVlQclZOWWtQWDg4RFBNR055TFE1Ym1RNzg5R2sta25FOHA1Y3pRdVktZDFTYXU5VTlZa0Vlc0hUQVJvclowVTF6YmRmNzJwSmRqSlRnTnRCNmdidnVwWG5vWkRC?oc=5",
+   "title": "Mortgage and refinance interest rates today, Friday, December 4, 2026: Mortgage rates move mostly higher ahead of Nov. employment report",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPLUp3dG1Cci1ySnBLUmlmQkFmYWp3UlRrZ0hCNUNxM2lJSUF5MlpUMXVocktiSGVwOGUxekR2a2tqTG82Z3NqMUpmZWdtRElhQVhpbWJidmlROTVfa21vSHh3ZXpnekMtY0w1LWliU1ZwMklMSVpMaGZUVURnckFsUDFhRjFwRDRNakVHaWJuTnI2dTZvUTBzOFNDWEZPYnhyMlJVOEtRTm45em1fdkNQQWpaYk1MTkRyY1lRcjBGZURSTHNqUlUyREt5cmluNVdvOHNCaG9jLVhvRmtOUjlldWJLOXN5Nnh3U1lmYjNTYS1OV3A2QnN6ZVJ4ZnBBUGlxZ1Q1bXdzUUxoa3NoOEp4aTRwdUt3cGd1Q25ZY3g2NW5NaFZvVWk5dXA4MGhzRXRx?oc=5",
    "outlet": "Yahoo Finance",
-   "published": "2026-12-03",
+   "published": "2026-12-04",
    "preferred": true
   }
  ]
