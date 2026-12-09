@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-07T21:58-05:00",
- "date": "2026-12-07",
- "rate": 6.69,
- "previous": 6.71,
- "change": -0.02,
+ "updated_at": "2026-12-08T19:05-05:00",
+ "date": "2026-12-08",
+ "rate": 6.72,
+ "previous": 6.69,
+ "change": 0.03,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.437,
-   "as_of": "2026-12-04",
+   "value": 6.548,
+   "as_of": "2026-12-07",
    "error": null,
    "excluded": false
   },
@@ -27,7 +27,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.95,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "error": null,
    "excluded": false
   },
@@ -39,7 +39,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.673,
-   "as_of": "2026-12-07",
+   "as_of": "2026-12-08",
    "error": null,
    "excluded": false
   },
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.2,
-   "date": "2026-12-04",
+   "value": 7.21,
+   "date": "2026-12-07",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
    "value": 5.01,
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,36 +96,36 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.51
+   "value": 0.49
   }
  },
  "news": [
   {
-   "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-   "outlet": "NerdWallet",
-   "published": "2026-12-07",
-   "preferred": true
-  },
-  {
-   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "title": "Current Florida Mortgage And Refinance Rates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZakpManpVZVNkM0JQdlV1T3RPWHdwYkUwVTRMQVh4UkVhajYtcl9SV2NrSkJSOHJZRWlQOHBoU0RCZ0RfMzdRcTNNWWRta2xTWjRyMUM3S1BZY2FwQTVFM2FuT1QtRTdhZkxjTE0tNjU?oc=5",
    "outlet": "Forbes",
-   "published": "2026-12-07",
+   "published": "2026-12-08",
    "preferred": true
   },
   {
-   "title": "Mortgage rates today, Dec. 7, 2026: Rates show little movement",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNMEZfSHZ0bm43MnBrN3EyMzBlTEFocHRPQXZISFh6dVRWa3Q4N1dIa0F3amJDbVZLNGIyVHBRY21RQkNzUmtIQi1TOFBoZWxra2hNTHh0TlBwcVJLR0gtMW1haWRuWmlGVDZWVTRtVQ?oc=5",
+   "title": "Mortgage rates today, Dec. 8, 2026, rates drop down slightly from day before",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUdzg5MkUwNU15c2toM0tWcXdVV2ZTRnJfMFF1dHRpMXNmRVBCZXBaaWZZUjc4RkQ2UW4zNGd3U3FnTTNzOVhNZE5DWTJZSkowc3ExR0o0aHhuS1pkaDdtTjM2LTk3MGVweWJ6TG1FWQ?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-07",
+   "published": "2026-12-08",
    "preferred": true
   },
   {
-   "title": "Current New York Mortgage And Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XLW83dVNhdGxxUkZhZ25RS3RtN0tFSkw0RWhScmVlLUQxMFdsQnRhMDlkcjRQaXJMa3duS0FhUzZhbFh2cmx1UVFoS1o2MjFQQXRwSThUaEZhZklIQ3I5WmJzXzRmV1FzYXNUdG8tS191Zw?oc=5",
+   "title": "Mortgage and refinance interest rates today, Tuesday, December 8, 2026: Purchase rates move lower compared to yesterday",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZThlcDNKdTQ2WXlLQklpSjNvNUQ3Y3kxeUVpdmNURi0taHZGazhTdXpOa253ZjhkS0lvT2tWQzVXMXN5SEdJdFpmd1hKd2hXRGR5R3ZfWXFXYk1CaF9TOEd2NUV3REdKa3VxWnJlUE1JbmZwZU4tb1YyRHdyMDRXX1Q4U2RJcTZ6Vmg5cGFNWXByQVpJbXNoRHF2OUVRWlYxQWxYazNTbDhfeksyNS1OUFc0eGxubTFncjJxckJPS1YxVHZHWmkybnBsMUdETWZ3dDVya1hwbGpodXQ4UFFMME5pZ05KT0U2dnNqN2VRdEFEV0JvRmlRVklHb0tkTkZ4TnJxbTRyOU9HaVRvSU9uMkMtazNJTXJGMkJN?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-08",
+   "preferred": true
+  },
+  {
+   "title": "Compare Today\u2019s Mortgage Rates",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
    "outlet": "Forbes",
-   "published": "2026-12-07",
+   "published": "2026-12-08",
    "preferred": true
   }
  ]
