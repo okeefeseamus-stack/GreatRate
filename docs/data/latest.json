@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-11T01:35-05:00",
- "date": "2026-12-11",
- "rate": 6.71,
- "previous": 6.69,
- "change": 0.02,
+ "updated_at": "2026-12-12T01:32-05:00",
+ "date": "2026-12-12",
+ "rate": 6.67,
+ "previous": 6.71,
+ "change": -0.04,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.545,
-   "as_of": "2026-12-09",
+   "value": 6.502,
+   "as_of": "2026-12-10",
    "error": null,
    "excluded": false
   },
@@ -26,8 +26,8 @@
    "note": "Daily lender survey",
    "in_average": true,
    "type": "scrape",
-   "value": 6.94,
-   "as_of": "2026-12-11",
+   "value": 6.87,
+   "as_of": "2026-12-12",
    "error": null,
    "excluded": false
   },
@@ -39,7 +39,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.645,
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "error": null,
    "excluded": false
   },
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.201,
-   "date": "2026-12-09",
+   "value": 7.198,
+   "date": "2026-12-10",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 4.92,
-   "date": "2026-12-09",
+   "value": 4.93,
+   "date": "2026-12-10",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,7 +96,7 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.49
+   "value": 0.53
   }
  },
  "news": [
@@ -104,28 +104,28 @@
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
-   "published": "2026-12-10",
+   "published": "2026-12-12",
    "preferred": true
   },
   {
    "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
    "outlet": "Forbes",
-   "published": "2026-12-10",
+   "published": "2026-12-11",
    "preferred": true
   },
   {
-   "title": "Mortgage rates today, Dec. 10, 2026: Rates seem mostly stuck",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQRU5wbkNGYzcxTDNEZldYaVJnSFhsUlhaa1NoVnQxdzJlSHZNTllORF9yaXhiTWpfelAxLVNoSXlUZGpEZmhMS0dWdkhMZkFmWXpsLWtBVi1XdU9hQmtxSTBTUnRTdUM0d25NYktaRQ?oc=5",
+   "title": "When Will Refinance Rates Go Down? December 2027 Forecast",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaaFRZTWplSkstUGtzNEttbWNDd205eXNaeG5Ha1RyYjNpa3RvWUc4TE5hY3MwYW1FbkZack5IU3dlbWJ5bmdkUjJiRWxVRTk1bmY0REtrTm11WU9hSk5HaUhjQ0JWamhkcjY2VE13?oc=5",
+   "outlet": "The Mortgage Reports",
+   "published": "2026-12-11",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage rates today, Dec. 11, 2026: Tiny fluctuations downward",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00OVVfUmVaX1d1RTZlMkxoZ1g5T2pidS1rSFlxX3hmMmFXbzZabl9VV0s5OEwxVDZoVWNoM2IxQmUtZm1kYnMxTEhmb29YeTZsREFqdHQ2bnRFMHhuc0oxWDc0U0VvQWx6OTE0cG95cw?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-10",
-   "preferred": true
-  },
-  {
-   "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-   "outlet": "Forbes",
-   "published": "2026-12-10",
+   "published": "2026-12-11",
    "preferred": true
   }
  ]
