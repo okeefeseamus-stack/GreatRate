@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-12T01:32-05:00",
- "date": "2026-12-12",
- "rate": 6.67,
- "previous": 6.71,
- "change": -0.04,
+ "updated_at": "2026-12-15T05:48-05:00",
+ "date": "2026-12-15",
+ "rate": 6.68,
+ "previous": 6.67,
+ "change": 0.01,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.502,
-   "as_of": "2026-12-10",
+   "value": 6.487,
+   "as_of": "2026-12-11",
    "error": null,
    "excluded": false
   },
@@ -27,7 +27,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.87,
-   "as_of": "2026-12-12",
+   "as_of": "2026-12-15",
    "error": null,
    "excluded": false
   },
@@ -38,8 +38,8 @@
    "note": "Partner-network quotes",
    "in_average": true,
    "type": "scrape",
-   "value": 6.645,
-   "as_of": "2026-12-12",
+   "value": 6.672,
+   "as_of": "2026-12-15",
    "error": null,
    "excluded": false
   },
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.198,
-   "date": "2026-12-10",
+   "value": 7.12,
+   "date": "2026-12-11",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 4.93,
-   "date": "2026-12-10",
+   "value": 4.88,
+   "date": "2026-12-11",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,36 +96,36 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.53
+   "value": 0.44
   }
  },
  "news": [
   {
+   "title": "Mortgage Rate History: 1970s To 2026",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMWNxSHJrSVpZUFdhcm1SN0FKbkpaYTR3V195dS1rTWhQY0dCWEhDT1ZlYkNlMi13aG5BdXpEN200UmhsRDZ2WDg1dEZyLTE3YjZuYi1HeWxSV0lvUkswbEM1bXRhN3dCeTBvU1Vn?oc=5",
+   "outlet": "Bankrate",
+   "published": "2026-12-15",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage rates today, Dec. 15, 2026: Rates show little movement",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uYTU2MzFVbEJMME5tT1JSYzV3Z1AwNV94UzBlQ2x3ZlVuNmdjcmNuYWJ1bkN1UUh0UTludEN4eUFDWDlvalMyVTZGNm1WbHA4MVJ2S2lDNWNCN29Yemoyc0pYS3pJYzg1YmI5SzBRTQ?oc=5",
+   "outlet": "Fortune",
+   "published": "2026-12-15",
+   "preferred": true
+  },
+  {
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
-   "published": "2026-12-12",
+   "published": "2026-12-15",
    "preferred": true
   },
   {
-   "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
-   "outlet": "Forbes",
-   "published": "2026-12-11",
-   "preferred": true
-  },
-  {
-   "title": "When Will Refinance Rates Go Down? December 2027 Forecast",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaaFRZTWplSkstUGtzNEttbWNDd205eXNaeG5Ha1RyYjNpa3RvWUc4TE5hY3MwYW1FbkZack5IU3dlbWJ5bmdkUjJiRWxVRTk1bmY0REtrTm11WU9hSk5HaUhjQ0JWamhkcjY2VE13?oc=5",
+   "title": "Mortgage Rates Climb to 7.23% in Freddie Mac\u2019s Weekly Survey | Today, December 14, 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS085clZtQU1xdm8yWjA3cERsMFh5d2xWSThHNW9jZlRuajVZUGlVdUN6eVJfVTJVWC1sSjJuUkhKOEtCN3o0Tk9KQURpZW84ckxrVVNjTmdicnM4ck9fT0hRM0NmN3FpYVB1NkhDTmNMU0cwM2REV1hTY0hsVklEejZfWHh4eGtXdXl2NjNIbWY?oc=5",
    "outlet": "The Mortgage Reports",
-   "published": "2026-12-11",
-   "preferred": true
-  },
-  {
-   "title": "Mortgage rates today, Dec. 11, 2026: Tiny fluctuations downward",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00OVVfUmVaX1d1RTZlMkxoZ1g5T2pidS1rSFlxX3hmMmFXbzZabl9VV0s5OEwxVDZoVWNoM2IxQmUtZm1kYnMxTEhmb29YeTZsREFqdHQ2bnRFMHhuc0oxWDc0U0VvQWx6OTE0cG95cw?oc=5",
-   "outlet": "Fortune",
-   "published": "2026-12-11",
+   "published": "2026-12-15",
    "preferred": true
   }
  ]
