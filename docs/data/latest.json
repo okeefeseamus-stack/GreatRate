@@ -1,6 +1,6 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-16T01:32-05:00",
+ "updated_at": "2026-12-16T16:42-05:00",
  "date": "2026-12-16",
  "rate": 6.69,
  "previous": 6.68,
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.546,
-   "as_of": "2026-12-14",
+   "value": 6.537,
+   "as_of": "2026-12-15",
    "error": null,
    "excluded": false
   },
@@ -26,7 +26,7 @@
    "note": "Daily lender survey",
    "in_average": true,
    "type": "scrape",
-   "value": 6.86,
+   "value": 6.85,
    "as_of": "2026-12-16",
    "error": null,
    "excluded": false
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.089,
-   "date": "2026-12-14",
+   "value": 7.136,
+   "date": "2026-12-15",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 4.86,
-   "date": "2026-12-14",
+   "value": 4.84,
+   "date": "2026-12-15",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,7 +96,7 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.4
+   "value": 0.45
   }
  },
  "news": [
@@ -108,24 +108,24 @@
    "preferred": true
   },
   {
-   "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
+   "title": "Compare Today's Mortgage Rates",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
    "outlet": "Forbes",
-   "published": "2026-12-15",
+   "published": "2026-12-16",
    "preferred": true
   },
   {
-   "title": "Mortgage Rates Rise to 7.23% in Freddie Mac Survey | Today, December 15, 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1p1ejdSZ3FkYUQ1dExYSjJ1WUhRVnFmeG1QWEY0TDhCVVhOWFRnRHpFUDFsZ2cyQXhCT3MtNkk3YVhBV205UHlyczd0U0V1ZXpOQkR1VU0wMFZRYlZOcHl5c3RUbkVyOE55alZWd0pzYWZrV0ZIMlp0N3JNdmJlVXd3V243c05ySTBxYk1IbXE?oc=5",
-   "outlet": "The Mortgage Reports",
-   "published": "2026-12-15",
-   "preferred": true
-  },
-  {
-   "title": "Mortgage rates today, Dec. 15, 2026: Rates show little movement",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uYTU2MzFVbEJMME5tT1JSYzV3Z1AwNV94UzBlQ2x3ZlVuNmdjcmNuYWJ1bkN1UUh0UTludEN4eUFDWDlvalMyVTZGNm1WbHA4MVJ2S2lDNWNCN29Yemoyc0pYS3pJYzg1YmI5SzBRTQ?oc=5",
+   "title": "Mortgage rates today, Dec. 16, 2026: Rates seem to be slowly inching down",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmNFRqcldDSnViNjRXbmd5Wm9Xb05qaUVNYmttSlplRkdjblBpa013MzAyZGZvaG92d2FwUjVmVWpuaDFscWN6Q0FYZG9DM3hiRmpTUmN4UlRhUmkxWWdmS3dPSXJkLWlhV3NpUlJQdw?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-15",
+   "published": "2026-12-16",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage Rates Rise to 7.23% in Freddie Mac\u2019s Weekly Survey | Today, December 16, 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVJjalg0cm91SmJka3NiSktvRXkwbTlUY2ZVbzdlMWRlWk9Va2R1VmxzekszLU95OEFUSXZNXzZ4Q2FHLUMyOXRvajQ4RmllTC1mWVpJQlMzUlA2N08tTkRIcm5IMGJjLUR3S3lpRWVFblVUYTRlMDA0R0JabVo5Z0dtR3dyVk1tY3ZuMTNIYVY?oc=5",
+   "outlet": "The Mortgage Reports",
+   "published": "2026-12-16",
    "preferred": true
   }
  ]
