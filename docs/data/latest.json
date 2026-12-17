@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-16T16:42-05:00",
- "date": "2026-12-16",
- "rate": 6.69,
- "previous": 6.68,
- "change": 0.01,
+ "updated_at": "2026-12-17T13:25-05:00",
+ "date": "2026-12-17",
+ "rate": 6.63,
+ "previous": 6.69,
+ "change": -0.06,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.537,
-   "as_of": "2026-12-15",
+   "value": 6.435,
+   "as_of": "2026-12-16",
    "error": null,
    "excluded": false
   },
@@ -27,7 +27,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.85,
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "error": null,
    "excluded": false
   },
@@ -38,8 +38,8 @@
    "note": "Partner-network quotes",
    "in_average": true,
    "type": "scrape",
-   "value": 6.672,
-   "as_of": "2026-12-16",
+   "value": 6.598,
+   "as_of": "2026-12-17",
    "error": null,
    "excluded": false
   },
@@ -50,8 +50,8 @@
    "note": "Weekly survey, Thursdays",
    "in_average": false,
    "type": "fred",
-   "value": 6.51,
-   "as_of": "2026-12-10",
+   "value": 6.55,
+   "as_of": "2026-12-17",
    "error": null,
    "excluded": false
   },
@@ -79,7 +79,7 @@
   },
   "rate_30y": {
    "value": 7.136,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
@@ -96,36 +96,36 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.45
+   "value": 0.51
   }
  },
  "news": [
   {
-   "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-   "outlet": "NerdWallet",
-   "published": "2026-12-16",
-   "preferred": true
-  },
-  {
    "title": "Compare Today's Mortgage Rates",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
    "outlet": "Forbes",
-   "published": "2026-12-16",
+   "published": "2026-12-17",
    "preferred": true
   },
   {
-   "title": "Mortgage rates today, Dec. 16, 2026: Rates seem to be slowly inching down",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmNFRqcldDSnViNjRXbmd5Wm9Xb05qaUVNYmttSlplRkdjblBpa013MzAyZGZvaG92d2FwUjVmVWpuaDFscWN6Q0FYZG9DM3hiRmpTUmN4UlRhUmkxWWdmS3dPSXJkLWlhV3NpUlJQdw?oc=5",
+   "title": "Mortgage rates today, Dec. 17, 2026: Slight decreases",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSU3F6YTZVSE1IVXZGUDZvTGo3MzIzVFVBeEFsZWl3TUduMEtteWdWSTk5Rm5MbE5teTRQSTdxRTJyd1JuRVFDY3ZiZG5vSGNZTTlFYWpyQV9OdlcxNEFGeDMwMG85UkllOUlKcUpqQQ?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-16",
+   "published": "2026-12-17",
    "preferred": true
   },
   {
-   "title": "Mortgage Rates Rise to 7.23% in Freddie Mac\u2019s Weekly Survey | Today, December 16, 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVJjalg0cm91SmJka3NiSktvRXkwbTlUY2ZVbzdlMWRlWk9Va2R1VmxzekszLU95OEFUSXZNXzZ4Q2FHLUMyOXRvajQ4RmllTC1mWVpJQlMzUlA2N08tTkRIcm5IMGJjLUR3S3lpRWVFblVUYTRlMDA0R0JabVo5Z0dtR3dyVk1tY3ZuMTNIYVY?oc=5",
-   "outlet": "The Mortgage Reports",
-   "published": "2026-12-16",
+   "title": "Current 10-Year Mortgage Rates",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VZHl4NjFLbnVkTUJuNWxlTENwanlVMi1OMGUyYjNyQWJvRGQwaXlULWk1MWxtUHBkVGR0Qy1vYldOSTlXbHh2SkQtM0c4RGZXNDJFY1pONDlnYmNyQUs4WUJmZi1CTTI5THdKeXpOX1VpUQ?oc=5",
+   "outlet": "Forbes",
+   "published": "2026-12-17",
+   "preferred": true
+  },
+  {
+   "title": "Current Florida Mortgage And Refinance Rates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZakpManpVZVNkM0JQdlV1T3RPWHdwYkUwVTRMQVh4UkVhajYtcl9SV2NrSkJSOHJZRWlQOHBoU0RCZ0RfMzdRcTNNWWRta2xTWjRyMUM3S1BZY2FwQTVFM2FuT1QtRTdhZkxjTE0tNjU?oc=5",
+   "outlet": "Forbes",
+   "published": "2026-12-17",
    "preferred": true
   }
  ]
