@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-18T13:07-05:00",
- "date": "2026-12-18",
- "rate": 6.7,
- "previous": 6.63,
- "change": 0.07,
+ "updated_at": "2026-12-21T16:39-05:00",
+ "date": "2026-12-21",
+ "rate": 6.71,
+ "previous": 6.7,
+ "change": 0.01,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.626,
-   "as_of": "2026-12-17",
+   "value": 6.607,
+   "as_of": "2026-12-18",
    "error": null,
    "excluded": false
   },
@@ -26,8 +26,8 @@
    "note": "Daily lender survey",
    "in_average": true,
    "type": "scrape",
-   "value": 6.9,
-   "as_of": "2026-12-18",
+   "value": 6.92,
+   "as_of": "2026-12-21",
    "error": null,
    "excluded": false
   },
@@ -38,8 +38,8 @@
    "note": "Partner-network quotes",
    "in_average": true,
    "type": "scrape",
-   "value": 6.587,
-   "as_of": "2026-12-18",
+   "value": 6.601,
+   "as_of": "2026-12-21",
    "error": null,
    "excluded": false
   },
@@ -78,14 +78,14 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.168,
-   "date": "2026-12-17",
+   "value": 7.179,
+   "date": "2026-12-18",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 4.9,
-   "date": "2026-12-16",
+   "value": 4.98,
+   "date": "2026-12-18",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -101,31 +101,31 @@
  },
  "news": [
   {
-   "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-   "outlet": "NerdWallet",
-   "published": "2026-12-18",
-   "preferred": true
-  },
-  {
-   "title": "Mortgage rates today, Dec. 18, 2026: Rates tick back up",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yTEhLLWRQUTMwcXNVT1Qweml0cFhhX3AxVWlPZlZRM2dVMkF3a2hIM2VPQy1QMUZOcEtUbkZxWDQzV0pTeTRrblF5c3RHV1BQS3hMTm51RUFqVW5Ib0ctdzBPZUdtcEFuUG5KY3kwcw?oc=5",
-   "outlet": "Fortune",
-   "published": "2026-12-18",
-   "preferred": true
-  },
-  {
-   "title": "When will mortgage rates go down? Experts predict 7% rates through 2028.",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRm5yaC1XcWVSUXE4cmhlV2ZYZmJFWG9Sa0hDd0QyWERON3pNdV9wNTlMZGtjWW9PSU9NUmdQN2RWanNXRHJLTFR3VjA5WFQwRW1wMVVYMVBiSk96d2VBWE85OGJrVGpacC00U0dlWmNtZ3hBOWRGV3dPMWdqWEY0ZzJDRk1uTEo1VGhMdmJCczgxb2oxanZtWm84ckI2bS1JTUdvR2d3dVk2U0stZU9BZDg4Z2VJLXFPcDlFVmRRaXBXaGFNdDIyRXkxYWV2MEZsS1lWTjFrU0FHNlNxMHc?oc=5",
-   "outlet": "Yahoo Finance",
-   "published": "2026-12-18",
-   "preferred": true
-  },
-  {
    "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
    "outlet": "Forbes",
-   "published": "2026-12-17",
+   "published": "2026-12-21",
+   "preferred": true
+  },
+  {
+   "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+   "outlet": "NerdWallet",
+   "published": "2026-12-21",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage rates today, Dec. 21, 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lZ01oN3QxVGxheTc1TDMtZXpqbVhaaFlHb29LZVV0X0pFVGZjVW94c1lad09hNXJiNURrTDN5Zkc4OHMxYzJ5bWtxbTJuRkRabkFVYjV5Sm1LODR0SVdXbFd0M0o4bUgtVWVnandhVQ?oc=5",
+   "outlet": "Fortune",
+   "published": "2026-12-21",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage Rates Fall in Freddie Mac\u2019s Weekly Survey | Today, December 21, 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUtFbTdBYUJ5QTRRLUFLdHlfMXk3SllQZDBGM2k3bElheTFmNk5iRFVHTGdTME1zTl9EVllSYjJ4c0pMRWxLZUdpYXU2cDBkdFo3UWRFYTNWR2ZLMWhGQWFXc3ppcTRXM2RKSkNURFRuT1JFd3o3ZEFsVVRpZURla05XUjdiaG5UWlZzOFhyRWk?oc=5",
+   "outlet": "The Mortgage Reports",
+   "published": "2026-12-21",
    "preferred": true
   }
  ]
