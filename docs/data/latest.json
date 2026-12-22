@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-21T16:39-05:00",
- "date": "2026-12-21",
- "rate": 6.71,
- "previous": 6.7,
- "change": 0.01,
+ "updated_at": "2026-12-22T14:54-05:00",
+ "date": "2026-12-22",
+ "rate": 6.76,
+ "previous": 6.71,
+ "change": 0.05,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.607,
-   "as_of": "2026-12-18",
+   "value": 6.764,
+   "as_of": "2026-12-21",
    "error": null,
    "excluded": false
   },
@@ -27,7 +27,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.92,
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "error": null,
    "excluded": false
   },
@@ -39,7 +39,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.601,
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "error": null,
    "excluded": false
   },
@@ -78,8 +78,8 @@
    "date": "2026-07-01"
   },
   "rate_30y": {
-   "value": 7.179,
-   "date": "2026-12-18",
+   "value": 7.204,
+   "date": "2026-12-21",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
@@ -96,36 +96,36 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.47
+   "value": 0.44
   }
  },
  "news": [
   {
-   "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-   "outlet": "Forbes",
-   "published": "2026-12-21",
-   "preferred": true
-  },
-  {
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "preferred": true
   },
   {
-   "title": "Mortgage rates today, Dec. 21, 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lZ01oN3QxVGxheTc1TDMtZXpqbVhaaFlHb29LZVV0X0pFVGZjVW94c1lad09hNXJiNURrTDN5Zkc4OHMxYzJ5bWtxbTJuRkRabkFVYjV5Sm1LODR0SVdXbFd0M0o4bUgtVWVnandhVQ?oc=5",
+   "title": "Compare Today's Mortgage Rates",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWTRCWTZjV2FtYlpMOFBxWjVNRF9EbGN0QUJYRHVXY1VyMTdSdGc2blVoM2lFYkI0elJNRVY2VER1RTJZNGEwendkNEFGejdfZkNOVTRTa3FWSkdISHNTcmNfYlBTY3M?oc=5",
+   "outlet": "Forbes",
+   "published": "2026-12-22",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage rates today, Dec. 22, 2026: Rates remain mostly stuck",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Zmk0aXZ5a2ZBSDc0V1RtZUZWZzh5VWxrb2lGdE54VWJUU0VHOGxidFR2alhZWWNTSkZSdWJtMGxmeHFsYUl3enQ5WmpfYjQwTnpWYU1QOWs0ZC1pazdyNFNKbi12Sk9DclBKM1BDNA?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "preferred": true
   },
   {
-   "title": "Mortgage Rates Fall in Freddie Mac\u2019s Weekly Survey | Today, December 21, 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUtFbTdBYUJ5QTRRLUFLdHlfMXk3SllQZDBGM2k3bElheTFmNk5iRFVHTGdTME1zTl9EVllSYjJ4c0pMRWxLZUdpYXU2cDBkdFo3UWRFYTNWR2ZLMWhGQWFXc3ppcTRXM2RKSkNURFRuT1JFd3o3ZEFsVVRpZURla05XUjdiaG5UWlZzOFhyRWk?oc=5",
-   "outlet": "The Mortgage Reports",
-   "published": "2026-12-21",
+   "title": "Mortgage and refinance interest rates today, Tuesday, December 22, 2026: Mortgage rates all higher than week-ago levels",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMUJaZnlzRFFvV2tWQi1xcExQc09JVmVZb1hIWldQN25SdzhOM3ZlbDk3Yzg5b3hMaUNLdFpweFFoYWNxYm9SYVptMEwxYWtiMDlYYS0wTEFUSlFFaGQtTG9zWnVIN2FhZTRxaDFXYWltNVhUMUlmS1pBLVdSa0RGN1JEQVVoNDQ1U01sdC03czJlWEpwYV9WZU5wYkxpd3l1ZHRqUXl6b2F0Um91ZmU0UTRXSjV4SVFSUk5LX2tJZEthellpaDlReFAtZnRvUmh1WGZkLUgyMVZ6ZWQ4WWFOQWxUSkt1cV9VOFRxUnFuV0JfS21CTzlmdzh3TU05Qlloa1JiUTZjRUhSNV9MenVhaGFiOFhMN2tmYTVV?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-22",
    "preferred": true
   }
  ]
