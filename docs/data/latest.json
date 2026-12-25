@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-24T14:30-05:00",
- "date": "2026-12-24",
+ "updated_at": "2026-12-25T14:18-05:00",
+ "date": "2026-12-25",
  "rate": 6.74,
- "previous": 6.7,
- "change": 0.04,
+ "previous": 6.74,
+ "change": 0.0,
  "averaged_count": 3,
  "sources": [
   {
@@ -27,7 +27,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.93,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "error": null,
    "excluded": false
   },
@@ -39,7 +39,7 @@
    "in_average": true,
    "type": "scrape",
    "value": 6.623,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-25",
    "error": null,
    "excluded": false
   },
@@ -101,16 +101,16 @@
  },
  "news": [
   {
-   "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
-   "outlet": "Forbes",
-   "published": "2026-12-24",
-   "preferred": true
-  },
-  {
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
+   "published": "2026-12-25",
+   "preferred": true
+  },
+  {
+   "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
+   "outlet": "Forbes",
    "published": "2026-12-24",
    "preferred": true
   },
@@ -122,9 +122,9 @@
    "preferred": true
   },
   {
-   "title": "When will mortgage rates go down? Why 7% could be the new normal.",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
-   "outlet": "Yahoo Finance",
+   "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "outlet": "Forbes",
    "published": "2026-12-24",
    "preferred": true
   }
