@@ -1,10 +1,10 @@
 {
  "title": "15-Year Rate Watch",
- "updated_at": "2026-12-30T15:13-05:00",
- "date": "2026-12-30",
- "rate": 6.75,
- "previous": 6.72,
- "change": 0.03,
+ "updated_at": "2026-12-31T15:31-05:00",
+ "date": "2026-12-31",
+ "rate": 6.76,
+ "previous": 6.75,
+ "change": 0.01,
  "averaged_count": 3,
  "sources": [
   {
@@ -14,8 +14,8 @@
    "note": "Actual locked rates, prior business day",
    "in_average": true,
    "type": "fred",
-   "value": 6.544,
-   "as_of": "2026-12-29",
+   "value": 6.598,
+   "as_of": "2026-12-30",
    "error": null,
    "excluded": false
   },
@@ -26,8 +26,8 @@
    "note": "Daily lender survey",
    "in_average": true,
    "type": "scrape",
-   "value": 6.95,
-   "as_of": "2026-12-30",
+   "value": 7.01,
+   "as_of": "2026-12-31",
    "error": null,
    "excluded": false
   },
@@ -38,8 +38,8 @@
    "note": "Partner-network quotes",
    "in_average": true,
    "type": "scrape",
-   "value": 6.767,
-   "as_of": "2026-12-30",
+   "value": 6.676,
+   "as_of": "2026-12-31",
    "error": null,
    "excluded": false
   },
@@ -50,8 +50,8 @@
    "note": "Weekly survey, Thursdays",
    "in_average": false,
    "type": "fred",
-   "value": 6.59,
-   "as_of": "2026-12-24",
+   "value": 6.63,
+   "as_of": "2026-12-31",
    "error": null,
    "excluded": false
   },
@@ -74,18 +74,18 @@
    "date": "2026-10-08"
   },
   "low_6m": {
-   "value": 5.69,
-   "date": "2026-07-01"
+   "value": 5.71,
+   "date": "2026-07-06"
   },
   "rate_30y": {
-   "value": 7.256,
-   "date": "2026-12-29",
+   "value": 7.216,
+   "date": "2026-12-30",
    "series": "OBMMIC30YF",
    "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
   },
   "treasury_10y": {
-   "value": 5.04,
-   "date": "2026-12-28",
+   "value": 5.07,
+   "date": "2026-12-29",
    "series": "DGS10",
    "url": "https://fred.stlouisfed.org/series/DGS10"
   },
@@ -96,36 +96,36 @@
    "url": "https://fred.stlouisfed.org/series/MSPUS"
   },
   "spread_30_15": {
-   "value": 0.51
+   "value": 0.46
   }
  },
  "news": [
   {
-   "title": "Today\u2019s 15-Year Mortgage Refinance Rates",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR3JlTlVuamZmTUN0MmtaN1h3UUVOWmNaNnZub2R4NmFOb1d1ZkNCTTF1bV9vd0k1YUduaC1FRWlUWWxnaFRDNVkyUGQ4UnZMdk1ROGlwcGdsOFlyTHF0dWdHempIRkg2R0RsTEdYLUVtVU55ZFhXMi1VZ1hHMU5UUi0xZlpqaEJPZGh0bQ?oc=5",
-   "outlet": "Forbes",
-   "published": "2026-12-30",
-   "preferred": true
-  },
-  {
    "title": "Today\u2019s Refinance Mortgage Rates | Rates Chart",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
    "outlet": "NerdWallet",
-   "published": "2026-12-30",
+   "published": "2026-12-31",
    "preferred": true
   },
   {
-   "title": "Mortgage rates today, Dec. 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90bFVobTJrNXN4eDVGNkpHRVpRMG55cjdQUVNPSFlfckdWVHJlODBfRHFGRl96Q0doV0VZM3Y3VEFsb3JUeWtiWmR6TW9uZF9oNmZqcmkzNDRCT1VJUjBCNVA3U1BScVZYbmxRbjJSdw?oc=5",
+   "title": "Current Florida Mortgage And Refinance Rates",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZakpManpVZVNkM0JQdlV1T3RPWHdwYkUwVTRMQVh4UkVhajYtcl9SV2NrSkJSOHJZRWlQOHBoU0RCZ0RfMzdRcTNNWWRta2xTWjRyMUM3S1BZY2FwQTVFM2FuT1QtRTdhZkxjTE0tNjU?oc=5",
+   "outlet": "Forbes",
+   "published": "2026-12-31",
+   "preferred": true
+  },
+  {
+   "title": "Mortgage rates today, Dec. 31, 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ZmZ1bjB4Nm1EbkZiUk90b1hqUGNJZ1pwVVVZVjdDblZOZlFyclMxdVNyS0Q2N0tBME5Fa3hFSUpMeHRQU0M0VldaeWtDdTQ2WGhFdzFQRmFQZDc0Q1Fvd3JBMlB4RHBPOU1mVlpPYw?oc=5",
    "outlet": "Fortune",
-   "published": "2026-12-30",
+   "published": "2026-12-31",
    "preferred": true
   },
   {
-   "title": "Mortgage Rates Could Rise as 10-Year Treasury Yield Hits 5.087% | Today, December 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUE3a2ZPMWktY0VlMC1KWllTUW1NdE5OOWdXQTNKSV9zTHBLOVBRemNhNlRJVjlOSjZpTUdQYnZRSWdyWXB6YVdOblJlWnRiYU15aWN0cG5UWXEwNWVPVG9weks2eEZIMlBPMkFNN1lFOFJ6aHp5U0E3eFB1TWxDRHVacV9BVjBzQnJYc216SVU?oc=5",
-   "outlet": "The Mortgage Reports",
-   "published": "2026-12-30",
+   "title": "When will mortgage rates go down? Relief from 7% rates is unlikely in the new year.",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMmFqekpUYWhma2FyWjl5X2YyOWo4THh4dHM4SjNpQTVXMl8yeVM4SnU1UkRsRC1lR3dUVTNzOUEtR01TOE1hdktFdThVREZvXzJ5dV84TERkZTNwUlVkZ2tTMkdLdXRoQ2trUVVqVlNsMm4wejdyM1Nya2pQUzJEUGpqTmxEV18xTDdEMzg0ZjlJV1ZKNzBpREZ0WkkzeERDTlI0OGk1cEJ6c0tZOGg2amtJemxYeHBIUk9qVFRWbE1XdUZMZ3l4Qzd1b3ZhX2hrZ0d5RnU1bmRqSTMzcVBPMDZoY2NvR0NRSVFBOQ?oc=5",
+   "outlet": "Yahoo Finance",
+   "published": "2026-12-31",
    "preferred": true
   }
  ]
